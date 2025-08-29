@@ -1,0 +1,16 @@
+[
+    {
+        "prompt": "What is the capital of India?",
+        "options": ["Delhi", "Mumbai", "Kolkata", "Chennai"],
+        "answer": "Delhi",
+        "difficulty": "easy",
+        "explanation": "Delhi is the capital of India."
+    },
+    {
+        "prompt": "Who is the President of India (2024)?",
+        "options": ["Droupadi Murmu", "Narendra Modi", "Rahul Gandhi", "Amit Shah"],
+        "answer": "Droupadi Murmu",
+        "difficulty": "medium",
+        "explanation": "Droupadi Murmu became president in 2022."
+    }
+]
