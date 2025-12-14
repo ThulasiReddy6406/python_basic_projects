@@ -1,0 +1,2 @@
+{'amount': 100.0, 'category': 'food', 'note': 'we went to hotel'}
+{'amount': 18974.0, 'category': 'school', 'note': 'schoolfee'}
